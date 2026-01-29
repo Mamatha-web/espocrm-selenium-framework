@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+  <test thread-count="5" name="Test">
+    <classes>
+      <class name="integrationTest.Account_ActivityTest"/>
+      <class name="integrationTest.Account_ContactTest"/>
+      <class name="integrationTest.LeadToContactConversionTest"/>
+      <class name="integrationTest.Opportunity_Quote_SalesOrderTest"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->

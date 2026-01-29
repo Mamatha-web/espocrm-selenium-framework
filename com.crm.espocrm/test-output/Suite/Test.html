@@ -1,0 +1,155 @@
+<html>
+<head>
+<title>TestNG:  Test</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>Test</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>15/0/0</td>
+</tr><tr>
+<td>Started on:</td><td>Thu Jan 29 11:41:12 IST 2026</td>
+</tr>
+<tr><td>Total time:</td><td>173 seconds (173121 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='systemTest.Contact_Opportunity_Stage_Lost_Test.STC_07_Test()'><b>STC_07_Test</b><br>Test class: systemTest.Contact_Opportunity_Stage_Lost_Test</td>
+<td></td>
+<td>9</td>
+<td>systemTest.Contact_Opportunity_Stage_Lost_Test@158a8276</td></tr>
+<tr>
+<td title='smokeTest.LeadTest.createLeadTest()'><b>createLeadTest</b><br>Test class: smokeTest.LeadTest</td>
+<td></td>
+<td>4</td>
+<td>smokeTest.LeadTest@bccb269</td></tr>
+<tr>
+<td title='integrationTest.LeadToContactConversionTest.ITR_03_Test()'><b>ITR_03_Test</b><br>Test class: integrationTest.LeadToContactConversionTest</td>
+<td></td>
+<td>8</td>
+<td>integrationTest.LeadToContactConversionTest@17f7cd29</td></tr>
+<tr>
+<td title='smokeTest.OpportunityTest.createOpportunityTest()'><b>createOpportunityTest</b><br>Test class: smokeTest.OpportunityTest</td>
+<td></td>
+<td>4</td>
+<td>smokeTest.OpportunityTest@6913c1fb</td></tr>
+<tr>
+<td title='smokeTest.ContactTest.createContactTest()'><b>createContactTest</b><br>Test class: smokeTest.ContactTest</td>
+<td></td>
+<td>4</td>
+<td>smokeTest.ContactTest@22fcf7ab</td></tr>
+<tr>
+<td title='integrationTest.Opportunity_Quote_SalesOrderTest.ITR_11_Test()'><b>ITR_11_Test</b><br>Test class: integrationTest.Opportunity_Quote_SalesOrderTest</td>
+<td></td>
+<td>13</td>
+<td>integrationTest.Opportunity_Quote_SalesOrderTest@13b6aecc</td></tr>
+<tr>
+<td title='systemTest.AssignUserAndTeamsToLeadConversionTest.STC_10_Test()'><b>STC_10_Test</b><br>Test class: systemTest.AssignUserAndTeamsToLeadConversionTest</td>
+<td></td>
+<td>11</td>
+<td>systemTest.AssignUserAndTeamsToLeadConversionTest@3c3d9b6b</td></tr>
+<tr>
+<td title='smokeTest.AccountTest.deleteAccountTest()'><b>deleteAccountTest</b><br>Test class: smokeTest.AccountTest</td>
+<td></td>
+<td>3</td>
+<td>smokeTest.AccountTest@66d18979</td></tr>
+<tr>
+<td title='integrationTest.Account_ContactTest.ITR_01_Test()'><b>ITR_01_Test</b><br>Test class: integrationTest.Account_ContactTest</td>
+<td></td>
+<td>8</td>
+<td>integrationTest.Account_ContactTest@609cd4d8</td></tr>
+<tr>
+<td title='integrationTest.Account_ActivityTest.ITR_6_Test()'><b>ITR_6_Test</b><br>Test class: integrationTest.Account_ActivityTest</td>
+<td></td>
+<td>6</td>
+<td>integrationTest.Account_ActivityTest@7d8704ef</td></tr>
+<tr>
+<td title='smokeTest.LeadTest.deleteLeadTest()'><b>deleteLeadTest</b><br>Test class: smokeTest.LeadTest</td>
+<td></td>
+<td>3</td>
+<td>smokeTest.LeadTest@bccb269</td></tr>
+<tr>
+<td title='smokeTest.AccountTest.createAccountTest()'><b>createAccountTest</b><br>Test class: smokeTest.AccountTest</td>
+<td></td>
+<td>4</td>
+<td>smokeTest.AccountTest@66d18979</td></tr>
+<tr>
+<td title='systemTest.Lead_to_Account_Opportunity_Test.STC_01_Test()'><b>STC_01_Test</b><br>Test class: systemTest.Lead_to_Account_Opportunity_Test</td>
+<td></td>
+<td>16</td>
+<td>systemTest.Lead_to_Account_Opportunity_Test@79d8407f</td></tr>
+<tr>
+<td title='smokeTest.OpportunityTest.deleteOpportunityTest()'><b>deleteOpportunityTest</b><br>Test class: smokeTest.OpportunityTest</td>
+<td></td>
+<td>3</td>
+<td>smokeTest.OpportunityTest@6913c1fb</td></tr>
+<tr>
+<td title='smokeTest.ContactTest.deleteContactTest()'><b>deleteContactTest</b><br>Test class: smokeTest.ContactTest</td>
+<td></td>
+<td>3</td>
+<td>smokeTest.ContactTest@22fcf7ab</td></tr>
+</table><p>
+</body>
+</html>

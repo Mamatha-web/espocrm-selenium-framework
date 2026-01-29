@@ -1,0 +1,402 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="15" passed="15" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-01-29T11:41:12 IST" name="Suite" finished-at="2026-01-29T11:44:05 IST" duration-ms="173121">
+    <groups>
+    </groups>
+    <test started-at="2026-01-29T11:41:12 IST" name="Test" finished-at="2026-01-29T11:44:05 IST" duration-ms="173121">
+      <class name="systemTest.Contact_Opportunity_Stage_Lost_Test">
+        <test-method is-config="true" signature="launchingBrowser(java.lang.String)[pri:0, instance:systemTest.Contact_Opportunity_Stage_Lost_Test@158a8276]" started-at="2026-01-29T11:43:12 IST" name="launchingBrowser" finished-at="2026-01-29T11:43:13 IST" duration-ms="1071" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchingBrowser -->
+        <test-method is-config="true" signature="loginToApp()[pri:0, instance:systemTest.Contact_Opportunity_Stage_Lost_Test@158a8276]" started-at="2026-01-29T11:43:13 IST" name="loginToApp" finished-at="2026-01-29T11:43:17 IST" duration-ms="3539" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginToApp -->
+        <test-method signature="STC_07_Test()[pri:0, instance:systemTest.Contact_Opportunity_Stage_Lost_Test@158a8276]" started-at="2026-01-29T11:43:17 IST" name="STC_07_Test" finished-at="2026-01-29T11:43:26 IST" duration-ms="9515" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- STC_07_Test -->
+        <test-method is-config="true" signature="signOut()[pri:0, instance:systemTest.Contact_Opportunity_Stage_Lost_Test@158a8276]" started-at="2026-01-29T11:43:26 IST" name="signOut" finished-at="2026-01-29T11:43:26 IST" duration-ms="272" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- signOut -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:systemTest.Contact_Opportunity_Stage_Lost_Test@158a8276]" started-at="2026-01-29T11:43:26 IST" name="closeBrowser" finished-at="2026-01-29T11:43:27 IST" duration-ms="555" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- systemTest.Contact_Opportunity_Stage_Lost_Test -->
+      <class name="integrationTest.Account_ActivityTest">
+        <test-method is-config="true" signature="launchingBrowser(java.lang.String)[pri:0, instance:integrationTest.Account_ActivityTest@7d8704ef]" started-at="2026-01-29T11:42:41 IST" name="launchingBrowser" finished-at="2026-01-29T11:42:43 IST" duration-ms="1151" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchingBrowser -->
+        <test-method is-config="true" signature="loginToApp()[pri:0, instance:integrationTest.Account_ActivityTest@7d8704ef]" started-at="2026-01-29T11:42:43 IST" name="loginToApp" finished-at="2026-01-29T11:42:46 IST" duration-ms="3531" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginToApp -->
+        <test-method signature="ITR_6_Test()[pri:0, instance:integrationTest.Account_ActivityTest@7d8704ef]" started-at="2026-01-29T11:42:46 IST" name="ITR_6_Test" finished-at="2026-01-29T11:42:53 IST" duration-ms="6485" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ITR_6_Test -->
+        <test-method is-config="true" signature="signOut()[pri:0, instance:integrationTest.Account_ActivityTest@7d8704ef]" started-at="2026-01-29T11:42:53 IST" name="signOut" finished-at="2026-01-29T11:42:53 IST" duration-ms="258" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- signOut -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:integrationTest.Account_ActivityTest@7d8704ef]" started-at="2026-01-29T11:42:53 IST" name="closeBrowser" finished-at="2026-01-29T11:42:53 IST" duration-ms="527" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- integrationTest.Account_ActivityTest -->
+      <class name="integrationTest.Opportunity_Quote_SalesOrderTest">
+        <test-method is-config="true" signature="launchingBrowser(java.lang.String)[pri:0, instance:integrationTest.Opportunity_Quote_SalesOrderTest@13b6aecc]" started-at="2026-01-29T11:42:53 IST" name="launchingBrowser" finished-at="2026-01-29T11:42:54 IST" duration-ms="1041" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchingBrowser -->
+        <test-method is-config="true" signature="loginToApp()[pri:0, instance:integrationTest.Opportunity_Quote_SalesOrderTest@13b6aecc]" started-at="2026-01-29T11:42:54 IST" name="loginToApp" finished-at="2026-01-29T11:42:58 IST" duration-ms="3599" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginToApp -->
+        <test-method signature="ITR_11_Test()[pri:0, instance:integrationTest.Opportunity_Quote_SalesOrderTest@13b6aecc]" started-at="2026-01-29T11:42:58 IST" name="ITR_11_Test" finished-at="2026-01-29T11:43:11 IST" duration-ms="13124" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ITR_11_Test -->
+        <test-method is-config="true" signature="signOut()[pri:0, instance:integrationTest.Opportunity_Quote_SalesOrderTest@13b6aecc]" started-at="2026-01-29T11:43:11 IST" name="signOut" finished-at="2026-01-29T11:43:11 IST" duration-ms="254" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- signOut -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:integrationTest.Opportunity_Quote_SalesOrderTest@13b6aecc]" started-at="2026-01-29T11:43:11 IST" name="closeBrowser" finished-at="2026-01-29T11:43:12 IST" duration-ms="556" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- integrationTest.Opportunity_Quote_SalesOrderTest -->
+      <class name="smokeTest.AccountTest">
+        <test-method is-config="true" signature="launchingBrowser(java.lang.String)[pri:0, instance:smokeTest.AccountTest@66d18979]" started-at="2026-01-29T11:41:44 IST" name="launchingBrowser" finished-at="2026-01-29T11:41:45 IST" duration-ms="1092" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchingBrowser -->
+        <test-method is-config="true" signature="setupTestData()[pri:0, instance:smokeTest.AccountTest@66d18979]" started-at="2026-01-29T11:41:45 IST" name="setupTestData" finished-at="2026-01-29T11:41:45 IST" duration-ms="78" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupTestData -->
+        <test-method is-config="true" signature="loginToApp()[pri:0, instance:smokeTest.AccountTest@66d18979]" started-at="2026-01-29T11:41:45 IST" name="loginToApp" finished-at="2026-01-29T11:41:49 IST" duration-ms="3600" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginToApp -->
+        <test-method signature="createAccountTest()[pri:0, instance:smokeTest.AccountTest@66d18979]" started-at="2026-01-29T11:41:49 IST" name="createAccountTest" finished-at="2026-01-29T11:41:53 IST" duration-ms="4217" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createAccountTest -->
+        <test-method is-config="true" signature="signOut()[pri:0, instance:smokeTest.AccountTest@66d18979]" started-at="2026-01-29T11:41:53 IST" name="signOut" finished-at="2026-01-29T11:41:54 IST" duration-ms="311" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- signOut -->
+        <test-method is-config="true" signature="loginToApp()[pri:0, instance:smokeTest.AccountTest@66d18979]" started-at="2026-01-29T11:41:54 IST" name="loginToApp" finished-at="2026-01-29T11:41:55 IST" duration-ms="952" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginToApp -->
+        <test-method signature="deleteAccountTest()[pri:0, instance:smokeTest.AccountTest@66d18979]" started-at="2026-01-29T11:41:55 IST" name="deleteAccountTest" finished-at="2026-01-29T11:41:58 IST" depends-on-methods="smokeTest.AccountTest.createAccountTest" duration-ms="3143" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteAccountTest -->
+        <test-method is-config="true" signature="signOut()[pri:0, instance:smokeTest.AccountTest@66d18979]" started-at="2026-01-29T11:41:58 IST" name="signOut" finished-at="2026-01-29T11:41:58 IST" duration-ms="238" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- signOut -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:smokeTest.AccountTest@66d18979]" started-at="2026-01-29T11:41:58 IST" name="closeBrowser" finished-at="2026-01-29T11:41:59 IST" duration-ms="699" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- smokeTest.AccountTest -->
+      <class name="systemTest.AssignUserAndTeamsToLeadConversionTest">
+        <test-method is-config="true" signature="launchingBrowser(java.lang.String)[pri:0, instance:systemTest.AssignUserAndTeamsToLeadConversionTest@3c3d9b6b]" started-at="2026-01-29T11:43:27 IST" name="launchingBrowser" finished-at="2026-01-29T11:43:28 IST" duration-ms="1111" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchingBrowser -->
+        <test-method is-config="true" signature="loginToApp()[pri:0, instance:systemTest.AssignUserAndTeamsToLeadConversionTest@3c3d9b6b]" started-at="2026-01-29T11:43:28 IST" name="loginToApp" finished-at="2026-01-29T11:43:32 IST" duration-ms="3546" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginToApp -->
+        <test-method signature="STC_10_Test()[pri:0, instance:systemTest.AssignUserAndTeamsToLeadConversionTest@3c3d9b6b]" started-at="2026-01-29T11:43:32 IST" name="STC_10_Test" finished-at="2026-01-29T11:43:43 IST" duration-ms="11210" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- STC_10_Test -->
+        <test-method is-config="true" signature="signOut()[pri:0, instance:systemTest.AssignUserAndTeamsToLeadConversionTest@3c3d9b6b]" started-at="2026-01-29T11:43:43 IST" name="signOut" finished-at="2026-01-29T11:43:43 IST" duration-ms="256" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- signOut -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:systemTest.AssignUserAndTeamsToLeadConversionTest@3c3d9b6b]" started-at="2026-01-29T11:43:43 IST" name="closeBrowser" finished-at="2026-01-29T11:43:44 IST" duration-ms="586" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- systemTest.AssignUserAndTeamsToLeadConversionTest -->
+      <class name="smokeTest.ContactTest">
+        <test-method is-config="true" signature="connectToDatabase()[pri:0, instance:smokeTest.ContactTest@22fcf7ab]" started-at="2026-01-29T11:41:12 IST" name="connectToDatabase" finished-at="2026-01-29T11:41:12 IST" duration-ms="446" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- connectToDatabase -->
+        <test-method is-config="true" signature="launchingBrowser(java.lang.String)[pri:0, instance:smokeTest.ContactTest@22fcf7ab]" started-at="2026-01-29T11:41:12 IST" name="launchingBrowser" finished-at="2026-01-29T11:41:14 IST" duration-ms="2107" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchingBrowser -->
+        <test-method is-config="true" signature="setupTestData()[pri:0, instance:smokeTest.ContactTest@22fcf7ab]" started-at="2026-01-29T11:41:14 IST" name="setupTestData" finished-at="2026-01-29T11:41:16 IST" duration-ms="1479" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupTestData -->
+        <test-method is-config="true" signature="loginToApp()[pri:0, instance:smokeTest.ContactTest@22fcf7ab]" started-at="2026-01-29T11:41:16 IST" name="loginToApp" finished-at="2026-01-29T11:41:20 IST" duration-ms="3734" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginToApp -->
+        <test-method signature="createContactTest()[pri:0, instance:smokeTest.ContactTest@22fcf7ab]" started-at="2026-01-29T11:41:20 IST" name="createContactTest" finished-at="2026-01-29T11:41:24 IST" duration-ms="4382" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createContactTest -->
+        <test-method is-config="true" signature="signOut()[pri:0, instance:smokeTest.ContactTest@22fcf7ab]" started-at="2026-01-29T11:41:24 IST" name="signOut" finished-at="2026-01-29T11:41:24 IST" duration-ms="331" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- signOut -->
+        <test-method is-config="true" signature="loginToApp()[pri:0, instance:smokeTest.ContactTest@22fcf7ab]" started-at="2026-01-29T11:41:24 IST" name="loginToApp" finished-at="2026-01-29T11:41:25 IST" duration-ms="934" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginToApp -->
+        <test-method signature="deleteContactTest()[pri:0, instance:smokeTest.ContactTest@22fcf7ab]" started-at="2026-01-29T11:41:25 IST" name="deleteContactTest" finished-at="2026-01-29T11:41:28 IST" depends-on-methods="smokeTest.ContactTest.createContactTest" duration-ms="3248" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteContactTest -->
+        <test-method is-config="true" signature="signOut()[pri:0, instance:smokeTest.ContactTest@22fcf7ab]" started-at="2026-01-29T11:41:28 IST" name="signOut" finished-at="2026-01-29T11:41:29 IST" duration-ms="229" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- signOut -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:smokeTest.ContactTest@22fcf7ab]" started-at="2026-01-29T11:41:29 IST" name="closeBrowser" finished-at="2026-01-29T11:41:29 IST" duration-ms="671" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="closeDataBaseConnection()[pri:0, instance:smokeTest.ContactTest@22fcf7ab]" started-at="2026-01-29T11:44:05 IST" name="closeDataBaseConnection" finished-at="2026-01-29T11:44:05 IST" duration-ms="13" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeDataBaseConnection -->
+      </class> <!-- smokeTest.ContactTest -->
+      <class name="integrationTest.Account_ContactTest">
+        <test-method is-config="true" signature="launchingBrowser(java.lang.String)[pri:0, instance:integrationTest.Account_ContactTest@609cd4d8]" started-at="2026-01-29T11:42:14 IST" name="launchingBrowser" finished-at="2026-01-29T11:42:15 IST" duration-ms="1046" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchingBrowser -->
+        <test-method is-config="true" signature="loginToApp()[pri:0, instance:integrationTest.Account_ContactTest@609cd4d8]" started-at="2026-01-29T11:42:15 IST" name="loginToApp" finished-at="2026-01-29T11:42:18 IST" duration-ms="3523" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginToApp -->
+        <test-method signature="ITR_01_Test()[pri:0, instance:integrationTest.Account_ContactTest@609cd4d8]" started-at="2026-01-29T11:42:18 IST" name="ITR_01_Test" finished-at="2026-01-29T11:42:27 IST" duration-ms="8262" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ITR_01_Test -->
+        <test-method is-config="true" signature="signOut()[pri:0, instance:integrationTest.Account_ContactTest@609cd4d8]" started-at="2026-01-29T11:42:27 IST" name="signOut" finished-at="2026-01-29T11:42:27 IST" duration-ms="334" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- signOut -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:integrationTest.Account_ContactTest@609cd4d8]" started-at="2026-01-29T11:42:27 IST" name="closeBrowser" finished-at="2026-01-29T11:42:28 IST" duration-ms="583" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- integrationTest.Account_ContactTest -->
+      <class name="smokeTest.LeadTest">
+        <test-method is-config="true" signature="launchingBrowser(java.lang.String)[pri:0, instance:smokeTest.LeadTest@bccb269]" started-at="2026-01-29T11:41:59 IST" name="launchingBrowser" finished-at="2026-01-29T11:42:00 IST" duration-ms="1093" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchingBrowser -->
+        <test-method is-config="true" signature="setupDate()[pri:0, instance:smokeTest.LeadTest@bccb269]" started-at="2026-01-29T11:42:00 IST" name="setupDate" finished-at="2026-01-29T11:42:00 IST" duration-ms="146" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupDate -->
+        <test-method is-config="true" signature="loginToApp()[pri:0, instance:smokeTest.LeadTest@bccb269]" started-at="2026-01-29T11:42:00 IST" name="loginToApp" finished-at="2026-01-29T11:42:04 IST" duration-ms="3784" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginToApp -->
+        <test-method signature="createLeadTest()[pri:0, instance:smokeTest.LeadTest@bccb269]" started-at="2026-01-29T11:42:04 IST" name="createLeadTest" finished-at="2026-01-29T11:42:08 IST" duration-ms="4757" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createLeadTest -->
+        <test-method is-config="true" signature="signOut()[pri:0, instance:smokeTest.LeadTest@bccb269]" started-at="2026-01-29T11:42:08 IST" name="signOut" finished-at="2026-01-29T11:42:09 IST" duration-ms="323" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- signOut -->
+        <test-method is-config="true" signature="loginToApp()[pri:0, instance:smokeTest.LeadTest@bccb269]" started-at="2026-01-29T11:42:09 IST" name="loginToApp" finished-at="2026-01-29T11:42:10 IST" duration-ms="980" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginToApp -->
+        <test-method signature="deleteLeadTest()[pri:0, instance:smokeTest.LeadTest@bccb269]" started-at="2026-01-29T11:42:10 IST" name="deleteLeadTest" finished-at="2026-01-29T11:42:13 IST" depends-on-methods="smokeTest.LeadTest.createLeadTest" duration-ms="3309" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteLeadTest -->
+        <test-method is-config="true" signature="signOut()[pri:0, instance:smokeTest.LeadTest@bccb269]" started-at="2026-01-29T11:42:13 IST" name="signOut" finished-at="2026-01-29T11:42:13 IST" duration-ms="215" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- signOut -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:smokeTest.LeadTest@bccb269]" started-at="2026-01-29T11:42:13 IST" name="closeBrowser" finished-at="2026-01-29T11:42:14 IST" duration-ms="553" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- smokeTest.LeadTest -->
+      <class name="integrationTest.LeadToContactConversionTest">
+        <test-method is-config="true" signature="launchingBrowser(java.lang.String)[pri:0, instance:integrationTest.LeadToContactConversionTest@17f7cd29]" started-at="2026-01-29T11:42:28 IST" name="launchingBrowser" finished-at="2026-01-29T11:42:29 IST" duration-ms="1184" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchingBrowser -->
+        <test-method is-config="true" signature="loginToApp()[pri:0, instance:integrationTest.LeadToContactConversionTest@17f7cd29]" started-at="2026-01-29T11:42:29 IST" name="loginToApp" finished-at="2026-01-29T11:42:32 IST" duration-ms="3566" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginToApp -->
+        <test-method signature="ITR_03_Test()[pri:0, instance:integrationTest.LeadToContactConversionTest@17f7cd29]" started-at="2026-01-29T11:42:32 IST" name="ITR_03_Test" finished-at="2026-01-29T11:42:41 IST" duration-ms="8268" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ITR_03_Test -->
+        <test-method is-config="true" signature="signOut()[pri:0, instance:integrationTest.LeadToContactConversionTest@17f7cd29]" started-at="2026-01-29T11:42:41 IST" name="signOut" finished-at="2026-01-29T11:42:41 IST" duration-ms="276" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- signOut -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:integrationTest.LeadToContactConversionTest@17f7cd29]" started-at="2026-01-29T11:42:41 IST" name="closeBrowser" finished-at="2026-01-29T11:42:41 IST" duration-ms="572" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- integrationTest.LeadToContactConversionTest -->
+      <class name="smokeTest.OpportunityTest">
+        <test-method is-config="true" signature="launchingBrowser(java.lang.String)[pri:0, instance:smokeTest.OpportunityTest@6913c1fb]" started-at="2026-01-29T11:41:29 IST" name="launchingBrowser" finished-at="2026-01-29T11:41:30 IST" duration-ms="1099" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchingBrowser -->
+        <test-method is-config="true" signature="setupData()[pri:0, instance:smokeTest.OpportunityTest@6913c1fb]" started-at="2026-01-29T11:41:30 IST" name="setupData" finished-at="2026-01-29T11:41:31 IST" duration-ms="271" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupData -->
+        <test-method is-config="true" signature="loginToApp()[pri:0, instance:smokeTest.OpportunityTest@6913c1fb]" started-at="2026-01-29T11:41:31 IST" name="loginToApp" finished-at="2026-01-29T11:41:34 IST" duration-ms="3569" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginToApp -->
+        <test-method signature="createOpportunityTest()[pri:0, instance:smokeTest.OpportunityTest@6913c1fb]" started-at="2026-01-29T11:41:34 IST" name="createOpportunityTest" finished-at="2026-01-29T11:41:39 IST" duration-ms="4814" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createOpportunityTest -->
+        <test-method is-config="true" signature="signOut()[pri:0, instance:smokeTest.OpportunityTest@6913c1fb]" started-at="2026-01-29T11:41:39 IST" name="signOut" finished-at="2026-01-29T11:41:39 IST" duration-ms="319" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- signOut -->
+        <test-method is-config="true" signature="loginToApp()[pri:0, instance:smokeTest.OpportunityTest@6913c1fb]" started-at="2026-01-29T11:41:39 IST" name="loginToApp" finished-at="2026-01-29T11:41:40 IST" duration-ms="927" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginToApp -->
+        <test-method signature="deleteOpportunityTest()[pri:0, instance:smokeTest.OpportunityTest@6913c1fb]" started-at="2026-01-29T11:41:40 IST" name="deleteOpportunityTest" finished-at="2026-01-29T11:41:43 IST" depends-on-methods="smokeTest.OpportunityTest.createOpportunityTest" duration-ms="3082" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteOpportunityTest -->
+        <test-method is-config="true" signature="signOut()[pri:0, instance:smokeTest.OpportunityTest@6913c1fb]" started-at="2026-01-29T11:41:43 IST" name="signOut" finished-at="2026-01-29T11:41:44 IST" duration-ms="238" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- signOut -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:smokeTest.OpportunityTest@6913c1fb]" started-at="2026-01-29T11:41:44 IST" name="closeBrowser" finished-at="2026-01-29T11:41:44 IST" duration-ms="573" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- smokeTest.OpportunityTest -->
+      <class name="systemTest.Lead_to_Account_Opportunity_Test">
+        <test-method is-config="true" signature="launchingBrowser(java.lang.String)[pri:0, instance:systemTest.Lead_to_Account_Opportunity_Test@79d8407f]" started-at="2026-01-29T11:43:44 IST" name="launchingBrowser" finished-at="2026-01-29T11:43:45 IST" duration-ms="1075" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchingBrowser -->
+        <test-method is-config="true" signature="loginToApp()[pri:0, instance:systemTest.Lead_to_Account_Opportunity_Test@79d8407f]" started-at="2026-01-29T11:43:45 IST" name="loginToApp" finished-at="2026-01-29T11:43:48 IST" duration-ms="3588" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginToApp -->
+        <test-method signature="STC_01_Test()[pri:0, instance:systemTest.Lead_to_Account_Opportunity_Test@79d8407f]" started-at="2026-01-29T11:43:48 IST" name="STC_01_Test" finished-at="2026-01-29T11:44:04 IST" duration-ms="16136" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- STC_01_Test -->
+        <test-method is-config="true" signature="signOut()[pri:0, instance:systemTest.Lead_to_Account_Opportunity_Test@79d8407f]" started-at="2026-01-29T11:44:04 IST" name="signOut" finished-at="2026-01-29T11:44:05 IST" duration-ms="269" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- signOut -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:systemTest.Lead_to_Account_Opportunity_Test@79d8407f]" started-at="2026-01-29T11:44:05 IST" name="closeBrowser" finished-at="2026-01-29T11:44:05 IST" duration-ms="624" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- systemTest.Lead_to_Account_Opportunity_Test -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
